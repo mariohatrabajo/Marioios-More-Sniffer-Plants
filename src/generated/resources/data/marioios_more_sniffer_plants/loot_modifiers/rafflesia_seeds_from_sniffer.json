@@ -1,0 +1,12 @@
+{
+  "type": "marioios_more_sniffer_plants:substitute_item",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:gameplay/sniffer_digging"
+    }
+  ],
+  "count": 1,
+  "item": "marioios_more_sniffer_plants:rafflesia_seeds",
+  "probability": 0.1
+}

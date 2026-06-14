@@ -1,0 +1,7 @@
+{
+  "parent": "marioios_more_sniffer_plants:block/wall_flower_parent",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "0": "marioios_more_sniffer_plants:block/lit_torchflower_block_wall"
+  }
+}

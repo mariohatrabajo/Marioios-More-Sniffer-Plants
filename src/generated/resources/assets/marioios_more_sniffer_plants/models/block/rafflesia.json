@@ -1,0 +1,9 @@
+{
+  "parent": "marioios_more_sniffer_plants:block/rafflesia_block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "marioios_more_sniffer_plants:block/rafflesia",
+    "particle": "marioios_more_sniffer_plants:block/rafflesia",
+    "top": "marioios_more_sniffer_plants:block/rafflesia_top"
+  }
+}

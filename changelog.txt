@@ -1,0 +1,18 @@
+0.1:
+    Added lit torchflower.
+    Added Rafflesia and its crop.
+    Added Hungry Pitcher Plant.
+    Added Golden Grass and its crop.
+
+TODO:
+    Asteroxylon (planta pirulo).
+    Cycad Tree.
+    Pereskioidae como caña de azucar? Necesitaria uso
+    Junco
+    Flor de loto (nenufar)
+    Primal Carrot.
+    Primal Potato.
+    Cactus que se divide como una chorus.
+    Champiñon brillante.
+    Champiñon que suelta esporas de veneno cuando la pisas.
+    Mandar a la mierda al sniffer.

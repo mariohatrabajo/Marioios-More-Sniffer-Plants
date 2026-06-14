@@ -1,0 +1,17 @@
+// 1.20.1	2026-05-07T11:01:35.3753391	Tags for minecraft:block mod id marioios_more_sniffer_plants
+90b3bcac3ed1e4e7e03ae9e2fa12b05143224bbe data/minecraft/tags/blocks/animals_spawnable_on.json
+90b3bcac3ed1e4e7e03ae9e2fa12b05143224bbe data/minecraft/tags/blocks/bamboo_plantable_on.json
+3195ae8cc0414d1628e20d347b11fa19addf099f data/minecraft/tags/blocks/climbable.json
+784e895ed2fd16b20e73a8037cde6d812493ca92 data/minecraft/tags/blocks/crops.json
+90b3bcac3ed1e4e7e03ae9e2fa12b05143224bbe data/minecraft/tags/blocks/dead_bush_may_place_on.json
+90b3bcac3ed1e4e7e03ae9e2fa12b05143224bbe data/minecraft/tags/blocks/dirt.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/blocks/fences.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/blocks/fence_gates.json
+78542465b149cf75ae6f0eafa3a4f11f70d62338 data/minecraft/tags/blocks/flowers.json
+3e69a03eb92da8e74c5c5f1040d4224fd3418af1 data/minecraft/tags/blocks/flower_pots.json
+90b3bcac3ed1e4e7e03ae9e2fa12b05143224bbe data/minecraft/tags/blocks/mineable/shovel.json
+78542465b149cf75ae6f0eafa3a4f11f70d62338 data/minecraft/tags/blocks/small_flowers.json
+90b3bcac3ed1e4e7e03ae9e2fa12b05143224bbe data/minecraft/tags/blocks/sniffer_diggable_block.json
+90b3bcac3ed1e4e7e03ae9e2fa12b05143224bbe data/minecraft/tags/blocks/sniffer_egg_hatch_boost.json
+90b3bcac3ed1e4e7e03ae9e2fa12b05143224bbe data/minecraft/tags/blocks/valid_spawn.json
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/blocks/walls.json

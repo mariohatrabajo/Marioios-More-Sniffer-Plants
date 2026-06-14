@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "marioios_more_sniffer_plants:block/rafflesia"
+  }
+}

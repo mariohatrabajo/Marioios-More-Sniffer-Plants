@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:spider_eye"
+    },
+    {
+      "item": "minecraft:pitcher_plant"
+    }
+  ],
+  "result": {
+    "item": "marioios_more_sniffer_plants:hungry_pitcher_plant"
+  }
+}

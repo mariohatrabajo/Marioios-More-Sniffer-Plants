@@ -1,0 +1,220 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage0",
+        "uvlock": true
+      },
+      "when": {
+        "age": "0",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage0",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "age": "0",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage0",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "age": "0",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage0",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "age": "0",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage0",
+        "uvlock": true,
+        "x": 270
+      },
+      "when": {
+        "age": "0",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage1",
+        "uvlock": true
+      },
+      "when": {
+        "age": "1",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage1",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "age": "1",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage1",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "age": "1",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage1",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "age": "1",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage1",
+        "uvlock": true,
+        "x": 270
+      },
+      "when": {
+        "age": "1",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage2",
+        "uvlock": true
+      },
+      "when": {
+        "age": "2",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage2",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "age": "2",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage2",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "age": "2",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage2",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "age": "2",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage2",
+        "uvlock": true,
+        "x": 270
+      },
+      "when": {
+        "age": "2",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage3",
+        "uvlock": true
+      },
+      "when": {
+        "age": "3",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage3",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "age": "3",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage3",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "age": "3",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage3",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "age": "3",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "marioios_more_sniffer_plants:block/rafflesia_crop_stage3",
+        "uvlock": true,
+        "x": 270
+      },
+      "when": {
+        "age": "3",
+        "up": "true"
+      }
+    }
+  ]
+}

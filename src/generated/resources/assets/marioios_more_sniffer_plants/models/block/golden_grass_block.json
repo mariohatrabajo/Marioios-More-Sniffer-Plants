@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "minecraft:block/dirt",
+    "side": "marioios_more_sniffer_plants:block/golden_grass_block_side",
+    "top": "marioios_more_sniffer_plants:block/golden_grass_block_top"
+  }
+}

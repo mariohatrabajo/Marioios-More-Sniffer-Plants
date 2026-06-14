@@ -1,0 +1,13 @@
+{
+  "creativetab.marioios_more_sniffer_plants_tab": "Más Plantas del Sniffer de Marioio",
+  "tooltip.marioios_more_sniffer_plants.rafflesia_seeds": "Puedes plantar estas semillas en enredaderas.",
+
+  "item.marioios_more_sniffer_plants.example_seeds": "Semillas de Ejemplo",
+  "block.marioios_more_sniffer_plants.lit_torchflower_block": "Plantorcha Encendida",
+  "block.marioios_more_sniffer_plants.rafflesia": "Rafflesia",
+  "item.marioios_more_sniffer_plants.rafflesia_seeds": "Semillas de Rafflesia",
+  "block.marioios_more_sniffer_plants.hungry_pitcher_plant": "Planta Odre Hambrienta",
+  "item.marioios_more_sniffer_plants.golden_grass_seeds": "Semillas de Hierba Dorada",
+  "block.marioios_more_sniffer_plants.golden_grass_block": "Bloque de Hierba Dorada",
+  "block.marioios_more_sniffer_plants.seahorse_bush": "Arbusto de Caballitos de Mar"
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "marioios_more_sniffer_plants:block/vine_with_overlay",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "overlay": "marioios_more_sniffer_plants:block/rafflesia_crop_stage2"
+  }
+}

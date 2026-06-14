@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "marioios_more_sniffer_plants:block/hungry_pitcher_plant_bottom"
+    },
+    "half=upper": {
+      "model": "marioios_more_sniffer_plants:block/hungry_pitcher_plant_top"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/pitcher_plant_top",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "top": "marioios_more_sniffer_plants:block/hungry_pitcher_plant_top"
+  }
+}
